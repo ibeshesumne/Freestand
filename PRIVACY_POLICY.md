@@ -46,6 +46,4 @@ We may update this privacy policy from time to time. The “Last updated” date
 
 For questions about this privacy policy or the app:
 
-- [Open an issue on GitHub](https://github.com/YOUR_GITHUB_USERNAME/Freestand/issues)
-
-Replace `YOUR_GITHUB_USERNAME` with your GitHub username.
+- [Open an issue on GitHub](https://github.com/ibeshesumne/Freestand/issues)

@@ -15,6 +15,4 @@ An iOS training journal. Log strength work, cardio, cold baths, and stretching; 
 
 ## Support
 
-[Report an issue or get help](https://github.com/YOUR_GITHUB_USERNAME/Freestand/issues)
-
-Replace `YOUR_GITHUB_USERNAME` with your GitHub username after you create the repository.
+[Report an issue or get help](https://github.com/ibeshesumne/Freestand/issues)
