@@ -1,0 +1,139 @@
+{
+  "typoReplacements": [
+    { "from": "barbel", "to": "barbell" },
+    { "from": "dumbell", "to": "dumbbell" },
+    { "from": "chesr", "to": "chest" },
+    { "from": "benchpress", "to": "bench press" },
+    { "from": "pulldown", "to": "pull down" },
+    { "from": "pullup", "to": "pull up" },
+    { "from": "pullups", "to": "pull ups" },
+    { "from": "pressdown", "to": "press down" },
+    { "from": "stepup", "to": "step up" },
+    { "from": "grutes", "to": "glutes" }
+  ],
+  "aliasGroups": [
+    {
+      "canonical": "Cable pulldown",
+      "aliases": ["Cable pull down", "cable pull down", "lat pull down machine"]
+    },
+    {
+      "canonical": "Bench press",
+      "aliases": ["benchpress", "Benchpress", "Bench Press", "Bench press"]
+    },
+    {
+      "canonical": "Bent-over barbell row",
+      "aliases": [
+        "Bent over barbell row",
+        "bent-over barbell row",
+        "Bentover barbell row",
+        "bentover barbell row",
+        "Bent over barbel row",
+        "Bent-over barbell rows"
+      ]
+    },
+    {
+      "canonical": "Lat pulldown",
+      "aliases": ["Lat pull down"]
+    },
+    {
+      "canonical": "Romanian deadlifts with dumbbell",
+      "aliases": [
+        "Romanian Deadlifts with dumbell",
+        "Romanian deadlifts with dumbell",
+        "Romanian Deadlifts With Dumbell"
+      ]
+    },
+    {
+      "canonical": "Dumbbell bench press",
+      "aliases": ["Dumbell Bench Press", "dumbell bench press"]
+    },
+    {
+      "canonical": "Incline dumbbell press",
+      "aliases": ["Inclined dumbbell press", "inclined dumbbell press"]
+    },
+    {
+      "canonical": "Michelle: Kettlebell squat with one foot on toe",
+      "aliases": ["Michelle kettlebell squat with one foot on toe"]
+    },
+    {
+      "canonical": "Seated leg press",
+      "aliases": ["Seated Leg Press", "seated leg press"]
+    },
+    {
+      "canonical": "Dumbbell side lateral raise",
+      "aliases": ["Dumbell Side Lateral Raise", "Dumbell side lateral raise"]
+    },
+    {
+      "canonical": "Kneeling reverse fly with one leg straight back",
+      "aliases": [
+        "Kneeling Reverse Fly With One Leg Straight Back",
+        "Kneeling reverse fly with one leg straight back"
+      ]
+    },
+    {
+      "canonical": "Single arm dumbbell squat",
+      "aliases": ["Single Arm Dumbbell Squat", "Single arm dumbbell squat"]
+    },
+    {
+      "canonical": "Pallof press with squat",
+      "aliases": ["Pallof Press with Squat", "Pallof Press with squat"]
+    },
+    {
+      "canonical": "Negative hang",
+      "aliases": ["Negative Hang", "Negative hang"]
+    },
+    {
+      "canonical": "Michelle: cable static lunge with front hold",
+      "aliases": ["Michelle: Cable Static Lunge With Front Hold"]
+    },
+    {
+      "canonical": "Squat lunge weighted",
+      "aliases": ["Squat Lunge Weighted", "squat lunge weighted"]
+    },
+    {
+      "canonical": "Dynamic stretching",
+      "aliases": ["Dynamic Stretching", "Dynamic stretching"]
+    },
+    {
+      "canonical": "Copenhagen plank",
+      "aliases": ["Copenhagen Plank", "Copenhagen plank"]
+    },
+    {
+      "canonical": "Standing military press",
+      "aliases": ["Standing Military Press", "Standing military press"]
+    },
+    {
+      "canonical": "Incline dumbbell curl",
+      "aliases": ["Incline Dumbbell Curl", "Incline Dumbbell curl"]
+    },
+    {
+      "canonical": "Chest press machine",
+      "aliases": ["Chest Press Machine", "Chest Press machine"]
+    },
+    {
+      "canonical": "Dumbbell pull over",
+      "aliases": ["Dumbbell Pull Over", "dumbbell pull over"]
+    },
+    {
+      "canonical": "Goblet squat",
+      "aliases": ["Goblet Squat", "Goblet squat"]
+    },
+    {
+      "canonical": "Press up",
+      "aliases": ["Press Up", "Press up"]
+    },
+    {
+      "canonical": "Abdominal crunch",
+      "aliases": ["Abdominal Crunch", "Abdominal crunch"]
+    },
+    {
+      "canonical": "Chest press",
+      "aliases": ["Chest Press", "chest press"]
+    }
+  ],
+  "fuzzyBlockedPairs": [
+    ["machine hip abductor", "machine hip adductor"],
+    ["hip abductor", "hip adductor"],
+    ["cable abduction", "cable adduction"]
+  ]
+}

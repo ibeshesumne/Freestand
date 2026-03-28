@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Free Stand — Support</title>
+  <meta name="description" content="Support and help for the Free Stand training journal app." />
+  <!-- If your Pages URL is not user.github.io/REPO, set your repo here: content="YOUR_USER/REPO" -->
+  <meta name="github-repo" content="" />
+  <style>
+    :root {
+      --bg: #0f1419;
+      --surface: #1a222d;
+      --text: #e8eaed;
+      --muted: #9aa0a6;
+      --accent: #7cb8ff;
+      --border: #2d3844;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1.25rem 4rem;
+    }
+    main {
+      max-width: 40rem;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin: 0 0 0.5rem;
+    }
+    .tag {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 2rem;
+    }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem 1.35rem;
+      margin-bottom: 1rem;
+    }
+    h2 {
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin: 0 0 0.75rem;
+    }
+    p { margin: 0 0 0.75rem; }
+    p:last-child { margin-bottom: 0; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    ul { margin: 0; padding-left: 1.2rem; }
+    li { margin-bottom: 0.35rem; }
+    code {
+      font-size: 0.88em;
+      background: var(--bg);
+      padding: 0.15em 0.4em;
+      border-radius: 4px;
+    }
+    footer {
+      margin-top: 2rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Free Stand</h1>
+    <p class="tag">Training log, theories, and statistics — support</p>
+
+    <section>
+      <h2>Get help</h2>
+      <p>
+        For questions, bugs, or requests, use
+        <a id="issues-link" href="https://github.com">GitHub Issues</a>
+        on this app’s repository.
+      </p>
+      <!-- Optional: set href to your real address for users who don’t use GitHub -->
+      <p id="email-line" hidden>
+        Email: <a id="support-email" href="#">—</a>
+      </p>
+    </section>
+
+    <section>
+      <h2>Common topics</h2>
+      <ul>
+        <li><strong>Backup</strong> — In the app: Admin → Export JSON to save your data; Import JSON to restore.</li>
+        <li><strong>Privacy</strong> — Your logs stay on your device. This page does not collect app data.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Free Stand is not a medical service. For health concerns, speak with a qualified professional.</p>
+    </footer>
+  </main>
+  <script>
+    (function () {
+      var meta = document.querySelector('meta[name="github-repo"]');
+      var explicit = (meta && meta.getAttribute("content") || "").trim();
+      var base = explicit ? "https://github.com/" + explicit.replace(/^\/+/, "") : "";
+      if (!base) {
+        var host = window.location.hostname;
+        var parts = window.location.pathname.split("/").filter(Boolean);
+        if (host.endsWith("github.io") && parts.length >= 1) {
+          var user = host.replace(".github.io", "");
+          base = "https://github.com/" + user + "/" + parts[0];
+        }
+      }
+      var issues = document.getElementById("issues-link");
+      if (issues && base) {
+        issues.href = base + "/issues";
+      }
+
+      var email = ""; // e.g. "you@domain.com" — leave empty to hide the email line
+      var line = document.getElementById("email-line");
+      var mail = document.getElementById("support-email");
+      if (email && line && mail) {
+        mail.href = "mailto:" + email;
+        mail.textContent = email;
+        line.hidden = false;
+      }
+    })();
+  </script>
+</body>
+</html>

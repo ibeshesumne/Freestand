@@ -1,0 +1,126 @@
+{
+  "types": [
+    {
+      "name": "Head Stretches",
+      "description": "Gentle mobility for the neck and upper cervical area—use small, slow ranges first. Keep jaw soft; avoid forcing rotation or pulling the head with the hands.",
+      "exampleMovements": [
+        "Chin tucks (draw the head straight back as if making a double chin)",
+        "Ear-to-shoulder side bends with opposite shoulder relaxed down",
+        "Slow half-circle “yes” and “no” patterns within a comfortable range"
+      ],
+      "sourceNote": "General neck-care patterns often grouped with warm-up; stop if you feel dizziness, numbness, or sharp pain."
+    },
+    {
+      "name": "Shoulder Mobility",
+      "description": "Improves pain-free range of the shoulder girdle—scapular motion, rotation, and overhead reach. Prefer smooth arcs over forcing end range.",
+      "exampleMovements": [
+        "Arm circles (small to large, both directions)",
+        "Cross-body shoulder stretch",
+        "Thread-the-needle (hands-and-knees or side-lying)"
+      ],
+      "sourceNote": "Examples overlap with dynamic shoulder patterns (e.g. arm swings, crossing patterns in flexibility routines)."
+    },
+    {
+      "name": "Chest Opener",
+      "description": "Counteracts forward-rounded posture by opening the pecs and anterior shoulder. Keep neck long; squeeze shoulder blades gently without shrugging.",
+      "exampleMovements": [
+        "Doorway pec stretch (forearm on frame, step through)",
+        "Clasped hands behind the back and lift the chest",
+        "Crossing-arms dynamic opener (controlled, after warm-up)"
+      ],
+      "sourceNote": "Draws on common shoulder-and-chest warm-up ideas (e.g. grouped “shoulder and chest” stretches)."
+    },
+    {
+      "name": "Upper Arm",
+      "description": "Targets the muscles around the upper arm and elbow—biceps, triceps, and supporting tissues—for comfort in reaching, pulling, and overhead work. Keep shoulders down and ribs quiet.",
+      "exampleMovements": [
+        "Overhead triceps stretch (elbow bent, hand behind head, gentle traction)",
+        "Biceps / anterior shoulder line: arm extended behind you at shoulder height with thumb up",
+        "Gentle forearm and wrist circles after static holds"
+      ],
+      "sourceNote": "Examples mirror common upper-body flexibility menus; pair with shoulder mobility if overhead range is limited."
+    },
+    {
+      "name": "Spinal Twist",
+      "description": "Encourages thoracic and sometimes lumbar rotation in a controlled way. Rotate from mid-back where possible; let the neck follow naturally—don’t crank it.",
+      "exampleMovements": [
+        "Seated or floor twist with a long spine",
+        "Supine knee-drop twist (both knees or one)",
+        "Standing thoracic rotation with hips facing forward"
+      ],
+      "sourceNote": "General spinal mobility examples; “spine and waistline” often appears as its own warm-up category."
+    },
+    {
+      "name": "Spinal Mobility",
+      "description": "Emphasizes flexion, extension, and segmental motion through the spine—often before or alongside rotation work. Move slowly and breathe; quality of segmental motion matters more than depth.",
+      "exampleMovements": [
+        "Cat-cow or quadruped flexion–extension with ribs stacked",
+        "Seated or standing pelvic tilts and gentle segmental rounding/extension",
+        "Supported thoracic extension over a chair edge or foam roller (gentle, not maximal)"
+      ],
+      "sourceNote": "Complements rotational “Spinal Twist” sessions; often used in warm-ups for desk athletes and lifters."
+    },
+    {
+      "name": "Core (abs, back, shoulders)",
+      "description": "Integrated trunk and shoulder-girdle patterns—rotation, diagonal reaches, and controlled flexion or extension that links midsection with the upper body. Keep breathing steady and avoid breath-holding.",
+      "exampleMovements": [
+        "Standing side reach or lateral line stretch with long spine",
+        "Half-kneeling or standing rotation with arms in a T or Y (controlled)",
+        "Quadruped bird-dog or slow dead-bug style reaches (mobility + control)"
+      ],
+      "sourceNote": "Bundled label from user log categories; wording kept general—adjust to your program and comfort."
+    },
+    {
+      "name": "Pelvic Floor Lower Abdominals",
+      "description": "Light, breath-linked awareness for the lower abdomen and pelvic region—often paired with gentle pelvic tilts. This is not a substitute for clinical care; ease off if you feel strain or pressure.",
+      "exampleMovements": [
+        "Diaphragmatic breathing with relaxed upper chest",
+        "Hooklying pelvic tilts with slow exhale",
+        "Gentle supine knee folds or marches with ribs soft"
+      ],
+      "sourceNote": "Framed as general movement education only—not medical or pelvic-floor therapy advice."
+    },
+    {
+      "name": "Hip Flexor",
+      "description": "Opens the front of the hip—often tight from sitting. Pairs well with glute activation afterward. Keep ribs stacked over pelvis to avoid overarching the lower back.",
+      "exampleMovements": [
+        "Low lunge with a slight posterior pelvic tuck",
+        "Kneeling hip-flexor stretch (rear knee padded)",
+        "Couch or bench-supported hip-flexor stretch"
+      ],
+      "sourceNote": "General mobility guidance; examples are common coaching cues."
+    },
+    {
+      "name": "Quad",
+      "description": "Stretches the front of the thigh (quadriceps), important for knee extension balance and hip position. Keep knees comfortable; if you feel pinching or sharp pain, ease off and try a gentler angle.",
+      "exampleMovements": [
+        "Standing quad stretch (ankle toward glute, stand tall)",
+        "Side-lying quad stretch",
+        "Half-kneeling quad / hip-flexor line (see also Hip Flexor)"
+      ],
+      "sourceNote": "Compiled for this app; inspired by standard warm-up body-area lists (e.g. Bowerman-style full-body stretch menus)."
+    },
+    {
+      "name": "Hamstring",
+      "description": "Targets the muscles at the back of the thigh. Improving hamstring length can ease lower-back stress and support knee tracking in squats and hinges. Move smoothly—avoid bouncing; breathe steadily and ease into the range you can control.",
+      "exampleMovements": [
+        "Standing forward fold (knees soft or straight, as comfortable)",
+        "Seated single-leg reach with a straight or slightly bent knee",
+        "Lying hamstring stretch with a strap or towel around the foot",
+        "Leg raise to front (dynamic, controlled) — after a brief warm-up"
+      ],
+      "sourceNote": "Examples aligned with common flexibility practice and dynamic leg patterns (e.g. Thomas Kurz-style routines). Not medical advice."
+    },
+    {
+      "name": "Calf",
+      "description": "Targets gastrocnemius and soleus for ankle dorsiflexion and Achilles comfort. Straight-leg bias hits the upper calf; bent-knee bias emphasizes soleus.",
+      "exampleMovements": [
+        "Wall calf stretch (rear leg straight, heel down)",
+        "Bent-knee wall stretch for lower calf",
+        "Gentle ankle circles after holding static positions"
+      ],
+      "sourceNote": "Typical static calf patterns; warm-up lists often include Achilles / calf as a dedicated area."
+    }
+  ],
+  "globalSource": "Short descriptions and example lists were written for Free Stand, informed by common coaching practice and themes similar to Thomas Kurz (Stretching Scientifically) and full-body warm-up stretch menus (e.g. Bowerman-style lists in archived training notes). Default categories are ordered roughly head-to-toe. This is educational only—not medical advice."
+}

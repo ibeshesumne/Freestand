@@ -1,0 +1,82 @@
+[
+  {
+    "id": "bundled_dorian_yates",
+    "category": "resistance",
+    "name": "Dorian Yates",
+    "shortDescription": "Strength — blood & guts style",
+    "sortOrder": 1000,
+    "notes": "",
+    "detailedDescription": "10 exercises. Last working set to failure (where safe).\n\n1. Leg extension → quads\n2. Barbell back squat or leg press → legs\n3. Nautilus pullover / barbell row / pull-up → lats\n4. Straight-arm cable pulldown or row → back thickness\n5. Dumbbell bench press → chest / shoulders / triceps (compound)\n6. Incline chest fly → pecs (isolation)\n7. Dumbbell lateral raise or cable → side delts (width; go heavy)\n8. Standing calf raise → calves\n9. Concentration curl → biceps\n10. Cable triceps pushdown → triceps (go heavy)",
+    "workoutDetails": "Goals: simple, no-frills mass training.\n\nRun as a straightforward gym routine — typically about twice per week when following this template. Keep sessions efficient; focus on intensity on the listed movements rather than extra fluff."
+  },
+  {
+    "id": "bundled_thomas_kurz",
+    "category": "stretch",
+    "name": "Stretching — Thomas Kurz",
+    "shortDescription": "Dynamic flexibility (guide to flexibility training)",
+    "sortOrder": 990,
+    "notes": "Source: Stretching Scientifically (Thomas Kurz).",
+    "detailedDescription": "Joint rotations (distal → central or reverse): fingers → wrists → elbows → shoulders → neck → trunk → hips → knees → toes (or reverse).\n\nLight aerobic warm-up ~5 min (march, easy jog, shadow boxing, knee raises).\n\nDynamic stretching — move through range with control; do not throw limbs. Increase ROM and speed gradually.\n\nExample movements (about 40 reps per movement in 4×10):\n• Arm swings backward\n• Crossing arms\n• Leg raise to front / side / back\n• Trunk rotation, side bends, forward & back bends (incl. from lying)\n\nTask-specific prep when needed (e.g. squats 3×12).\n\nSets: perform exercises in sets of 8–12 reps where applicable.",
+    "workoutDetails": "Philosophy: flexibility work is tied to strength — tense before relaxing into a stretch when increasing ROM; tense at end range to build strength at length.\n\nPerform dynamic stretches for a few minutes twice per day if the goal is to express flexibility in dynamic movements.\n\nBreathing: exhale when flexing the spine or compressing the rib cage; inhale when extending the spine and expanding the chest."
+  },
+  {
+    "id": "bundled_william_bowerman",
+    "category": "cardio",
+    "name": "Track — William Bowerman",
+    "shortDescription": "Track & field coach (1970s–1990s)",
+    "sortOrder": 980,
+    "notes": "Source: High Performance Training (Bowerman).",
+    "detailedDescription": "Warm-up structure\n• Light jog to raise muscle temperature.\n• Stretch all major groups over ~10–20 min — start light, build to thorough positions; hold final stretches ~20–30 s, relaxed (not forced).\n\n10 stretch positions (examples)\n1. Achilles / calf\n2. Back\n3. Hamstring\n4. Groin\n5. Spine / waist\n6. Quadriceps\n7. Shoulder & chest\n8. Ankle\n9. Abdominal\n10. Hip\n\nBrief calisthenics after stretching (e.g. jumping jacks for shoulders/groin; toe raises / run-in-place; half squat; push-ups; sit-ups / leg raises).\n\nMicrocycle (weekly emphasis)\n• Daily: general endurance, flexibility, small-muscle strength.\n• Every other day: large-muscle strength.\n• ~3×/week: specific endurance (submax).\n• ~2×/week: specific endurance (near max), maintenance strength / flexibility / speed, bounding & speed work.",
+    "workoutDetails": "Principles: moderation, consistency, rest. Training follows overload, specificity, and reversibility — build a base before specialization, progress load over time, and use restoration.\n\nWarm-up goal: warm and lightly sweating, not fatigued; finish with event-specific prep.\n\nMind habits: relaxation, stress management, positive self-talk, self-regulation, mental rehearsal, concentration, energy control — evaluate performances calmly and emphasize positives."
+  },
+  {
+    "id": "bundled_pat_oshea",
+    "category": "resistance",
+    "name": "Strength fitness — Pat O'Shea",
+    "shortDescription": "Scientific principles — weight training (1970s)",
+    "sortOrder": 970,
+    "notes": "Source: Scientific Principles and Methods of Strength Fitness.",
+    "detailedDescription": "Rep & set schemes (DeLorme et al.)\n• Pure strength: ~1–3 reps, 3–4 sets, near-max load.\n• Muscular endurance: ~10–12 reps, 3–4 sets, max sustainable load for reps.\n• Combined strength + endurance: ~5–6 reps, 3–4 sets, ~90% or better.\n\nDeLorme progression: light → quarter → half → three-quarters → max for the rep scheme.\n\nZinovieff (Oxford): after warm-up, heaviest set first, then reduce load across sets.\n\nMacQueen: distinguish hypertrophy vs strength blocks — hypertrophy often alternate-day bodyparts, 8–10 reps, 3–4 sets; strength emphasis may use weights you can only move for 2–3 reps on early sets.\n\nExample: Schemansky reportedly used DeLorme-style loading ~5 days/week when peaking.",
+    "workoutDetails": "Big ideas: SAID (specific adaptation to imposed demands), progressive overload, and that hypertrophy generally needs forceful work — not only submaximal volume.\n\nUse measurements (e.g. bench/squat for large groups, 5–8 rep zone for combined strength/endurance, 12–15 for endurance emphasis) to track progress and fatigue."
+  },
+  {
+    "id": "bundled_pearl_limited",
+    "category": "resistance",
+    "name": "Pearl — Limited weight program",
+    "shortDescription": "Short session template",
+    "sortOrder": 960,
+    "notes": "",
+    "detailedDescription": "Limited weight program (example layout)\n\nSet × reps — movement\n1 × 30 — Warm-up\n1 × 30 — Abs — sit-up\n1 × 30 — Abs — dumbbell side bend\n1 × 30 — Abs — alternating leg raise\n2 × 10 — Chest — medium-grip barbell bench press\n2 × 10 — Chest — straight-arm dumbbell pullover\n2 × 10 — Shoulders — standing military press\n2 × 10 — Back — wide-grip lat pulldown (rear)\n2 × 10 — Triceps — standing dumbbell extension\n2 × 10 — Biceps — standing medium-grip barbell curl\n2 × 10 — Thigh — heels-up medium-stance squat\n\nDuration: about 30–60 min, 2–3× per week (adjust to recovery).",
+    "workoutDetails": "Mindset: start sessions positive; believe the work produces change; be precise with sets/reps/time; add load only when form and capacity allow. Total preparation beats hoping for intensity without structure."
+  },
+  {
+    "id": "bundled_peter_attia",
+    "category": "cardio",
+    "name": "Cardio & strength — Peter Attia (triangle)",
+    "shortDescription": "Zone 2 vs VO₂ max balance",
+    "sortOrder": 950,
+    "notes": "",
+    "detailedDescription": "Weekly shape (example — adjust to your schedule)\n• Aim for most weekly time in Zone 2 and a smaller slice at VO₂ max intensity so the “triangle” of base × height (aerobic base × top-end) has good area.\n\nExample week (illustrative)\n• Mon — lower-body strength & stability (~90 min)\n• Tue — Zone 2 + stability\n• Wed — upper-body strength (~90–120 min)\n• Thu — repeat Tue pattern\n• Fri — repeat Mon pattern\n• Sat — Zone 2 morning; repeat Wed upper session\n• Sun — Zone 2 then short VO₂ intervals after substantial prior work that day\n\nZone 2: ramp ~10 min, then steady work — bike, row, brisk walk, swim, etc. VO₂: ~3–8 min repeats (e.g. 4 on / 4 off), tuned to tolerance.",
+    "workoutDetails": "Concept: maximize training quality by growing both a broad aerobic base (Zone 2) and a meaningful VO₂ max stimulus — not chasing arbitrary volume in only one quality.\n\nPractical Zone 2 cue: conversational-but-working effort; lactate ~2 mmol/L is sometimes used as a lab anchor. Separate heavy strength from hard cardio across the day when stacking both."
+  },
+  {
+    "id": "bundled_vo2max_runners_world",
+    "category": "cardio",
+    "name": "vVO₂ max — Runners World style",
+    "shortDescription": "Short intervals at vVO₂ max",
+    "sortOrder": 940,
+    "notes": "",
+    "detailedDescription": "Main set (classic progression)\n• Warm up thoroughly (easy running, drills, strides).\n• Repeat: 30 s run at vVO₂ max pace, 30 s at ~50% of that pace for recovery.\n• Continue until you cannot hold the target vVO₂ pace on the work bout.\n• Cool down with several minutes easy.\n• Over time, progress toward longer work (e.g. 60 s / 60 s).\n\nSelf-test (treadmill) outline: warm up; 1% grade; use RPE or lab HR to estimate zones; final minutes push to map HR/pace to training targets.",
+    "workoutDetails": "Why: running at vVO₂ max improves oxygen delivery, leg power, and neuromuscular coordination at race-relevant speeds.\n\nInterpretation helpers: note peak HR in a controlled test to set tempo (~85% HRmax) vs easy (~70–80%). Combine with easy days — this session is demanding."
+  },
+  {
+    "id": "bundled_bone_stimulus",
+    "category": "medical_bone",
+    "name": "Bone stimulus — 5-day outline",
+    "shortDescription": "Weight-bearing & varied loading",
+    "sortOrder": 930,
+    "notes": "Inspired by bone-loading summaries; adjust for joint health.",
+    "detailedDescription": "Day 1 — lower body / hip BMD\n• Back squat — 5×5\n• Romanian deadlift — 4×6\n• Step-ups with DB — 3×8/side\n• Leg press — 3×8\n• Farmer carry — 3×40 s\n\nDay 2 — run / row\n• Option A: 10×1 min run / 1 min walk; hill repeats 8×20–30 s\n• Option B: row 5×3 min moderate / 2 min easy; easy swim cool-down\n\nDay 3 — posterior chain / spine\n• Trap-bar deadlift — 4×4–5\n• Hip thrust / glute bridge — 4×6\n• Seated row — 3×8\n• Back extension — 3×12\n• Loaded march — 3×30–40 s\n\nDay 4 — run or swim\n• Easy run 20–25 min + strides; or swim 20–40 min easy\n\nDay 5 — angles / single-leg emphasis\n• Goblet squat — 3×8\n• Lateral lunge — 3×8/side\n• Single-leg RDL — 3×6/side\n• Lateral step-up — 3×6/side\n• Suitcase carry — 3×30–40 s/side",
+    "workoutDetails": "Rationale: bone adapts to habitual loads and impacts — walking, jumping, carrying, and resistance training that loads the spine and hips from multiple directions. Balance work (single-leg, lateral) complements compressive loading. Regularity beats occasional huge sessions; build gradually if new to impact work."
+  }
+]

@@ -2,17 +2,20 @@
 //  FreestandApp.swift
 //  Freestand
 //
-//  Created by ml on 27/3/2026.
-//
 
-import SwiftUI
 import SwiftData
+import SwiftUI
 
 @main
 struct FreestandApp: App {
     var sharedModelContainer: ModelContainer = {
         let schema = Schema([
-            Item.self,
+            ExerciseLog.self,
+            CardioLog.self,
+            StretchLog.self,
+            ColdBathLog.self,
+            TheoryEntry.self,
+            TheoryVersionEntry.self,
         ])
         let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
 
@@ -26,6 +29,10 @@ struct FreestandApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .task {
+                    let context = sharedModelContainer.mainContext
+                    try? BundledTheoriesSeeder.seedIfMissing(context: context)
+                }
         }
         .modelContainer(sharedModelContainer)
     }
